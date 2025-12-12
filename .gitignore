@@ -1,0 +1,9 @@
+frozen_bert_models/
+frozen_bert_models_2000/
+unfrozen_bert_models_2000/
+old/
+wandb/
+*.out
+*.pkl
+*.txt
+*.pt
